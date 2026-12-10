@@ -1,6 +1,6 @@
 # Estructura del informe
 
-Informe de **1 a 2 páginas** con estas secciones:
+Informe de **1 a 2 páginas** con estas secciones: 
 
 1. **Resumen ejecutivo** (máximo 5 líneas)
 2. **Contexto investigado**
