@@ -23,7 +23,7 @@ Anexo con una guía breve de actuación y otro con las fuentes normativas.
 
 La premisa central es que la preceptoría debe escuchar, contener, registrar e informar, pero no investigar sola ni forzar mediaciones cuando hay indicios de hostigamiento. La respuesta debe ser institucional, confidencial y orientada a proteger a los estudiantes y reparar el vínculo.
 
-El documento se adjunta automáticamente para su descarga.
+
 
 
 
